@@ -1,0 +1,5 @@
+Level: Error
+Message: The Content Security Policy 'frame-ancestors 'self' https://*.3ds.com;' was delivered in report-only mode, but does not specify a 'report-uri'; the policy will have no effect. Please either add a 'report-uri' directive, or deliver the policy via the 'Content-Security-Policy' header.
+Source: https://eu1-ifwe.3dexperience.3ds.com/?addinmode=solidworks
+Line: 0
+-----------------------
